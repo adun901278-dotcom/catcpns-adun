@@ -1,0 +1,26 @@
+CAT ADUN — PAKET WEBSITE AWAL
+
+Isi:
+- index.html: website CAT responsif, dapat dibuka langsung di browser.
+- Memuat menu Beranda, Try Out Gratis, Try Out CPNS Berbayar, Kontak WhatsApp.
+- Mesin ujian demo: navigasi soal, timer, pilihan jawaban, submit, skor otomatis.
+- Kunci jawaban tidak ditampilkan saat ujian.
+
+PENTING:
+1. Versi ini adalah prototipe fungsional dan memuat 6 soal contoh, bukan seluruh 110 soal dari naskah.
+2. Jangan gunakan skor demo untuk menilai kelulusan karena jumlah soal belum lengkap.
+3. Sebelum publikasi sebagai CAT sungguhan, masukkan seluruh 110 soal dan lakukan audit kunci serta bobot.
+4. Ambang batas yang diminta: TWK 65/150, TIU 80/175, TKP 166/225.
+5. Paket berbayar saat ini berupa tombol pemesanan WhatsApp, belum memiliki pembayaran/verifikasi akun.
+6. Website statis tidak dapat merahasiakan jawaban secara kuat jika kunci berada di JavaScript. Untuk try out berbayar dan pembahasan yang benar-benar terlindungi, diperlukan backend/database dan verifikasi pembayaran.
+
+CARA MEMBUKA:
+Klik dua kali index.html untuk menjalankan demo di komputer.
+
+CARA PUBLIKASI GRATIS:
+Gunakan GitHub Pages (akun GitHub gratis):
+- Buat repository publik baru, misalnya cat-adun.
+- Unggah index.html ke root repository.
+- Buka Settings > Pages.
+- Pada Build and deployment pilih Deploy from a branch, branch main, folder /(root), lalu Save.
+- Tunggu proses deployment selesai; alamat website akan tampil pada halaman Pages.
